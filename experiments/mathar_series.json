@@ -1,0 +1,19 @@
+{
+  "direct_board_lengths": [
+    0,
+    60
+  ],
+  "direct_oriented_tilings": 2047,
+  "direct_geometric_orbits": 559,
+  "table_55_numeric_entries": 288,
+  "source_equations": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "series_through_board_length": 960,
+  "coefficients_compared_in_x": 966
+}

@@ -1,0 +1,1 @@
+How many ways can 2×3 tiles cover a five-row board, up to reflection? Mark each boundary where four tiles meet. Reading those marks from either end connects the count to Losanitsch’s triangle and proves Mathar’s six 2013 formulas. All six identities were checked in Lean 4.
